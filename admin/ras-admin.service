@@ -1,0 +1,24 @@
+[Unit]
+Description=Raspisanie admin
+After=network.target
+
+[Service]
+User=ras-admin
+Group=ras-admin
+ExecStart=/usr/bin/python3 -B /opt/ras-admin/admin.py
+Restart=on-failure
+RestartSec=5
+MemoryMax=120M
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ReadWritePaths=/srv/ras-data /var/lib/ras-admin
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_UNIX
+# соседний бот админке не виден
+InaccessiblePaths=-/opt/hood
+
+[Install]
+WantedBy=multi-user.target

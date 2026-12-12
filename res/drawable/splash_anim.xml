@@ -1,0 +1,9 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" android:drawable="@drawable/splash_icon">
+    <target android:name="box" android:animation="@animator/splash_box"/>
+    <target android:name="pin1" android:animation="@animator/splash_pin1"/>
+    <target android:name="pin2" android:animation="@animator/splash_pin2"/>
+    <target android:name="line" android:animation="@animator/splash_line"/>
+    <target android:name="clock" android:animation="@animator/splash_clock"/>
+    <target android:name="hand" android:animation="@animator/splash_hand"/>
+    <target android:name="hands" android:animation="@animator/splash_hands"/>
+</animated-vector>

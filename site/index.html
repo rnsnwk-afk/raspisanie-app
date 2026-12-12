@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Расписание</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f5f0;--t:#17231d;--m:#5a6a61;--a:#1b6b4c;--on:#fff;--l:#cfd8cf}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1512;--t:#eaf1ec;--m:#9daea4;--a:#4cc38a;--on:#0b2419;--l:#2a3830}}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.5 system-ui,sans-serif}
+main{max-width:28rem;margin:0 auto;padding:3rem 1.25rem}h1{font-size:2rem;margin:0 0 .5rem}h2{font-size:1.1rem;margin:1.75rem 0 .25rem}p{color:var(--m);margin:.5rem 0}a{color:var(--a)}
+.get{display:block;margin:1.75rem 0;padding:1rem;border-radius:6px;background:var(--a);color:var(--on);text-align:center;text-decoration:none;font-weight:600}
+figure{margin:1.75rem 0}figcaption{color:var(--m);font-size:.9rem;margin-top:.5rem}
+.note{display:flex;align-items:center;gap:1rem;padding:.8rem 1rem;border-radius:6px;background:#1b6b4c;color:#fff;line-height:1.3}.note b{display:block}.note span{font-size:.95rem}
+@property --s{syntax:"<integer>";initial-value:765;inherits:true}@property --m1{syntax:"<integer>";initial-value:12;inherits:true}
+.time{font-size:2.2rem;font-variant-numeric:tabular-nums;animation:go 765s linear infinite;--m1:calc(var(--s)/60 - .5)}
+.time::before{counter-reset:m var(--m1) s calc(var(--s) - 60*var(--m1));content:counter(m,decimal-leading-zero) ":" counter(s,decimal-leading-zero)}
+@keyframes go{from{--s:765}to{--s:0}}
+</style></head><body><main>
+<h1>Расписание</h1>
+<p>Текущий урок, время до звонка и следующий кабинет: в виджете и на экране блокировки.</p>
+<figure><div class="note"><div class="time" role="img" aria-label="Осталось около 12 минут"></div><div><b>Геометрия</b><span>каб. 220<br>→ География, 319</span></div></div>
+<figcaption>Так урок выглядит на экране блокировки. Таймер идёт сам.</figcaption></figure>
+<a class="get" href="/Raspisanie.apk">Скачать для Android</a>
+<p>Нужен Android 10 или новее. Телефон спросит разрешение на установку из браузера, потому что приложение не из магазина.</p>
+<p>Расписание обновляется само через интернет.</p>
+<p><a href="https://t.me/respisaniee">Поддержка в Telegram</a> · <a href="/privacy.html">Какие данные хранятся</a></p>
+</main></body></html>

@@ -1,0 +1,18 @@
+<resources>
+    <color name="bg">#0E1512</color>
+    <color name="card">#18221D</color>
+    <color name="text">#EAF1EC</color>
+    <color name="muted">#9DAEA4</color>
+    <color name="line">#2A3830</color>
+    <color name="accent">#4CC38A</color>
+    <color name="on_accent">#0B2419</color>
+    <color name="pause">#F2BC62</color>
+    <color name="accent_blue">#62A4F5</color>
+    <color name="on_accent_blue">#0A2547</color>
+    <color name="accent_teal">#35BACB</color>
+    <color name="on_accent_teal">#04272D</color>
+    <color name="accent_pink">#F2709F</color>
+    <color name="on_accent_pink">#4A0D2B</color>
+    <color name="accent_gray">#C5D0D6</color>
+    <color name="on_accent_gray">#1B2429</color>
+</resources>

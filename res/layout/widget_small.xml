@@ -1,0 +1,32 @@
+<!-- Фон отдельной картинкой: так её можно покрасить в любой цвет на всех версиях Android -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_clip" android:clipToOutline="true">
+<ImageView android:id="@+id/photo" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:scaleType="centerCrop" android:visibility="gone" android:importantForAccessibility="no"/>
+<ImageView android:id="@+id/back" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:src="@drawable/widget_bg" android:scaleType="fitXY" android:importantForAccessibility="no"/>
+<LinearLayout
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_vertical"
+    android:paddingHorizontal="14dp" android:paddingVertical="8dp">
+    <TextView android:id="@+id/label" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="12sp" android:textColor="@color/accent" android:maxLines="1" android:ellipsize="end"/>
+        <ImageView android:id="@+id/label_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:scaleType="fitStart" android:visibility="gone"/>
+    <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="16sp" android:textStyle="bold" android:textColor="@color/text" android:maxLines="1" android:ellipsize="end"/>
+        <ImageView android:id="@+id/title_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:scaleType="fitStart" android:visibility="gone"/>
+    <TextView android:id="@+id/detail" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="13sp" android:textColor="@color/text" android:maxLines="1" android:ellipsize="end"/>
+        <ImageView android:id="@+id/detail_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:scaleType="fitStart" android:visibility="gone"/>
+    <LinearLayout android:id="@+id/timer_box" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Chronometer android:id="@+id/timer" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="20sp" android:fontFeatureSettings="tnum" android:textStyle="bold" android:textColor="@color/accent" android:maxLines="1"/>
+        <TextView android:id="@+id/timer_label" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="6dp" android:textSize="12sp" android:textColor="@color/muted" android:maxLines="1"/>
+    </LinearLayout>
+    <TextView android:id="@+id/next" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="12sp" android:textColor="@color/muted" android:maxLines="1" android:ellipsize="end"/>
+        <ImageView android:id="@+id/next_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:scaleType="fitStart" android:visibility="gone"/>
+</LinearLayout>
+</FrameLayout>

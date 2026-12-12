@@ -1,0 +1,17 @@
+<resources>
+    <bool name="light_bars">true</bool>
+    <style name="App" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/light_bars</item>
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+    <style name="Accent_blue"><item name="android:colorAccent">@color/accent_blue</item></style>
+    <style name="Accent_teal"><item name="android:colorAccent">@color/accent_teal</item></style>
+    <style name="Accent_pink"><item name="android:colorAccent">@color/accent_pink</item></style>
+    <style name="Accent_gray"><item name="android:colorAccent">@color/accent_gray</item></style>
+</resources>

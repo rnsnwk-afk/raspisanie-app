@@ -1,0 +1,27 @@
+<!-- Фон отдельной картинкой: так её можно покрасить в любой цвет на всех версиях Android -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_clip" android:clipToOutline="true">
+<ImageView android:id="@+id/photo" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:scaleType="centerCrop" android:visibility="gone" android:importantForAccessibility="no"/>
+<ImageView android:id="@+id/back" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:src="@drawable/widget_bg" android:scaleType="fitXY" android:importantForAccessibility="no"/>
+<LinearLayout
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:paddingHorizontal="16dp" android:paddingVertical="4dp">
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="16sp" android:textStyle="bold" android:textColor="@color/text" android:maxLines="1" android:ellipsize="end"/>
+        <ImageView android:id="@+id/title_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:scaleType="fitStart" android:visibility="gone"/>
+        <TextView android:id="@+id/next" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="12sp" android:textColor="@color/muted" android:maxLines="1" android:ellipsize="end"/>
+        <ImageView android:id="@+id/next_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:scaleType="fitStart" android:visibility="gone"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/timer_box" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginStart="10dp" android:orientation="vertical" android:gravity="end">
+        <Chronometer android:id="@+id/timer" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="22sp" android:fontFeatureSettings="tnum" android:textStyle="bold" android:textColor="@color/accent" android:maxLines="1"/>
+    </LinearLayout>
+</LinearLayout>
+</FrameLayout>
