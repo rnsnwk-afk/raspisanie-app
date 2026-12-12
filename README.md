@@ -1,4 +1,17 @@
+<div align="center">
+
 # Расписание
+
+**Расписание уроков: Android-приложение без Gradle, виджет iPhone и веб-админка**
+
+![Java](https://img.shields.io/badge/Java-E76F00?logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 Android-приложение с расписанием уроков для школьного класса, виджет для iPhone и веб-админка для обновления расписания.
 
