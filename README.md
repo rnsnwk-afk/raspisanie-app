@@ -12,7 +12,12 @@
 
 <p align="center"><strong>Расписание уроков: Android-приложение без Gradle, виджет iPhone и веб-админка</strong></p>
 
-<p align="center"><sub>Java · Android · Python · <a href="LICENSE">MIT</a></sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-E76F00?logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT"></a>
+</p>
 
 ## <a><img src="docs/readme/calendar.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
