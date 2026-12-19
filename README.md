@@ -1,17 +1,20 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Расписание — Уроки и перемены">
+  </picture>
+</p>
 
-# Расписание
+<p align="center">
+  <a href="#start"><img src="docs/readme/build-rose.svg" alt="Сборка" width="114"></a> &nbsp;
+  <a href="https://github.com/rnsnwk-afk/raspisanie-app/archive/refs/heads/main.zip"><img src="docs/readme/zip.svg" alt="Скачать ZIP" width="147"></a>
+</p>
 
-**Расписание уроков: Android-приложение без Gradle, виджет iPhone и веб-админка**
+<p align="center"><strong>Расписание уроков: Android-приложение без Gradle, виджет iPhone и веб-админка</strong></p>
 
-![Java](https://img.shields.io/badge/Java-E76F00?logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
-![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+<p align="center"><sub>Java · Android · Python · <a href="LICENSE">MIT</a></sub></p>
 
-</div>
-
-## О проекте
+## <a><img src="docs/readme/calendar.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
 Android-приложение с расписанием уроков для школьного класса, виджет для iPhone и веб-админка для обновления расписания.
 
@@ -21,7 +24,9 @@ Android-приложение с расписанием уроков для шк�
 - **iPhone** (`iphone/`): виджет для Scriptable, берёт данные с того же сервера.
 - **Приватность**: сервер не хранит имя, телефон, почту и местоположение (см. `assets/privacy.txt`).
 
-## Сборка
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Сборка
 
 ```sh
 export ANDROID_TOOLS=/path/to/android-tools   # android.jar, d8, aapt2, json.jar
@@ -33,4 +38,8 @@ export ANDROID_TOOLS=/path/to/android-tools   # android.jar, d8, aapt2, json.jar
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-rose.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
